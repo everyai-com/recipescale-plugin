@@ -1,0 +1,29 @@
+{
+  "name": "recipescale",
+  "version": "1.0.0",
+  "description": "Scale recipes, convert units: scale recipe, convert units, merge shopping list, cost per serving.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://recipe-scale.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/recipescale-plugin",
+  "license": "MIT",
+  "keywords": [
+    "convert",
+    "cost",
+    "list",
+    "merge",
+    "recipe",
+    "scale",
+    "serving",
+    "shopping",
+    "units",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "RecipeScale",
+  "documentationUrl": "https://recipe-scale.magicteams.ai/",
+  "supportUrl": "https://recipe-scale.magicteams.ai/support",
+  "privacyPolicyUrl": "https://recipe-scale.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://recipe-scale.magicteams.ai/terms"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "recipescale",
+  "description": "RecipeScale: Scale recipes, convert units.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "recipescale",
+      "source": "./",
+      "description": "Scale recipes, convert units: scale recipe, convert units, merge shopping list, cost per serving."
+    }
+  ]
+}

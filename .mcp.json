@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recipescale": {
+      "type": "http",
+      "url": "https://recipe-scale.magicteams.ai/mcp"
+    }
+  }
+}
