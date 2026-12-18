@@ -4,14 +4,8 @@ Scale recipes, convert units. A Claude plugin by Magicteams AI that connects the
 
 Tools: Scale recipe, Convert units, Merge shopping list, Cost per serving.
 
-- Website: https://recipe-scale.magicteams.ai/
-- Privacy: https://recipe-scale.magicteams.ai/privacy
-- Terms: https://recipe-scale.magicteams.ai/terms
-- Support: https://recipe-scale.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/recipescale-plugin
-/plugin install recipescale@recipescale
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

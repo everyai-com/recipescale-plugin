@@ -1,6 +1,6 @@
 {
   "name": "recipescale",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scale recipes, convert units: scale recipe, convert units, merge shopping list, cost per serving.",
   "author": {
     "name": "Magicteams AI"
